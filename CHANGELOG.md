@@ -1,23 +1,27 @@
-# 更新记录
+# Changelog
+
+**English** | [简体中文](CHANGELOG.zh-CN.md)
 
 ## 2026-09-12
 
-- 初始化独立论文项目，采用主题分组、四列论文表和按会议年份组织的中文笔记。
-- 收录已核实的 15 篇论文：2026 年 4 篇、2025 年 3 篇、2023 年 2 篇、2021 年 4 篇、2020 年 1 篇、2019 年 1 篇；年份按清单中的发表或录用口径计算。
-- 建立 GWD、GauCho、O2-RT-DETR 三篇原创摘要初筛笔记、完整笔记模板和阅读记录。
-- 核实入口包括 arXiv、CVF、PMLR、NeurIPS、ECVA、OpenReview 和作者代码仓库；范围为初始精选收录，未完成全量文献审查。
-- 区分 RiO-DETR 基础代码与论文完整实现的状态，保留 LOGOS / Point2RBox-v3 的首发和录用年份差异；FGAA-FPN 保持预印本状态。
-- 所有论文为待读、未验证；尚未精读或复现，也未配置自动抓取。
+- Made English the default for the homepage and documentation, with Simplified Chinese counterparts and language switches in both directions.
+- Kept all 15 paper entries and 3 notes aligned across languages. Translation does not constitute a new round of paper verification.
+- Initialized the standalone collection with topic groups, four-column paper tables, and notes organized by venue and year.
+- Added 15 verified paper entries: 4 from 2026, 3 from 2025, 2 from 2023, 4 from 2021, 1 from 2020, and 1 from 2019. Years follow the publication or acceptance status stated in the list.
+- Created original abstract screening notes for GWD, GauCho, and O2-RT-DETR, a full note template, and a reading tracker.
+- Checked metadata through arXiv, CVF, PMLR, NeurIPS, ECVA, OpenReview, and author repositories. This was an initial curated selection, not an exhaustive literature review.
+- Distinguished the RiO-DETR base code release from the complete paper implementation, preserved the first-posted versus acceptance-year differences for LOGOS and Point2RBox-v3, and kept FGAA-FPN labeled as a preprint.
+- All papers remain to read and unverified by local reproduction. Close reading, reproduction, and automated collection have not been completed or configured.
 
-## 后续更新模板
+## Entry Template
 
 ```text
 ## YYYY-MM-DD
-- 检查来源与时间范围：
-- 新增论文：
-- 发表信息 / 代码 / 链接更新：
-- 阅读或复现证据：
-- 下次检查重点：
+- Sources checked and time range:
+- New papers:
+- Publication / code / link updates:
+- Reading or reproduction evidence:
+- Next verification priorities:
 ```
 
-[返回论文清单](README.md)
+[Back to the paper list](README.md)

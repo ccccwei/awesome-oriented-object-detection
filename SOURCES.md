@@ -1,48 +1,50 @@
-# 来源与格式参考
+# Sources and Format References
 
-本次核实日期：2026-09-12。
+**English** | [简体中文](SOURCES.zh-CN.md)
 
-## 主要格式参考
+Verified on: 2026-09-12.
 
-采用 [whut09/Awesome-object-detection](https://github.com/whut09/Awesome-object-detection) 的组织方式：**主题目录 → 论文表格 → 单篇 Markdown 笔记**。
+## Primary Format Reference
 
-- 首页保留 `Year / Pub / Title / Links` 四列，链接包含 `paper`、`code` 和已建立的 `note`。
-- 独立笔记放在 `docs/<VenueYear>/oriented_object_detection/`。
-- 参考其笔记中的总结、问题、方法、实验和局限结构。只有完成精读或复现后才填写对应结论；初筛阶段不打分。
-- 个人阅读状态和核实细节放入 [TRACKING.md](TRACKING.md)，让首页便于浏览。
+This repository follows the organization of [whut09/Awesome-object-detection](https://github.com/whut09/Awesome-object-detection): **topic navigation → paper tables → individual Markdown notes**.
 
-本仓库的中文内容依据原始论文来源独立整理，不复制参考项目的解读或评分。
+- The homepage uses four columns: `Year / Pub / Title / Links`. Links include `paper`, `code`, and `note` when a note exists.
+- Individual notes live in `docs/<VenueYear>/oriented_object_detection/`.
+- The note structure draws on its summary, problem, method, experiments, and limitations sections. Add conclusions only after completing the relevant close reading or reproduction; do not assign ratings during initial screening.
+- Personal reading status and verification details live in [TRACKING.md](TRACKING.md) to keep the homepage easy to browse.
 
-## 其他结构参考
+The content in this repository is independently compiled from original paper sources. It does not copy interpretations or ratings from the reference project.
 
-| 项目 | 参考价值 |
+## Other Structural References
+
+| Project | Useful reference |
 | --- | --- |
-| [RUCAIBox/LLMSurvey](https://github.com/RUCAIBox/LLMSurvey) | 用研究问题划分主题，提供导航 |
-| [Event-AHU/Mamba_State_Space_Model_Paper_List](https://github.com/Event-AHU/Mamba_State_Space_Model_Paper_List) | 年份归档与更新记录 |
-| [Vincentqyw/cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) | 自动生成日期流；可作为以后候选论文收集方式的参考 |
-| [visionxiang/awesome-object-detection-in-aerial-images](https://github.com/visionxiang/awesome-object-detection-in-aerial-images) | 航空影像检测的历史论文、方法与数据集入口 |
+| [RUCAIBox/LLMSurvey](https://github.com/RUCAIBox/LLMSurvey) | Topic organization around research questions and navigation |
+| [Event-AHU/Mamba_State_Space_Model_Paper_List](https://github.com/Event-AHU/Mamba_State_Space_Model_Paper_List) | Year-based archives and update records |
+| [Vincentqyw/cv-arxiv-daily](https://github.com/Vincentqyw/cv-arxiv-daily) | Automatically generated daily feeds; a possible reference for future candidate-paper collection |
+| [visionxiang/awesome-object-detection-in-aerial-images](https://github.com/visionxiang/awesome-object-detection-in-aerial-images) | Historical papers, methods, and dataset links for aerial image detection |
 
-仓库有提交、README 页头显示近期日期，不代表论文清单已覆盖到该日期。跨方向项目主要用于格式参考。
+Recent commits or a recent date in a README header do not establish that a paper list covers publications through that date. Projects from other research areas mainly serve as format references.
 
-## 论文发现与核实
+## Paper Discovery and Verification
 
-| 来源 | 用途 |
+| Source | Purpose |
 | --- | --- |
-| [arXiv 搜索](https://arxiv.org/search/?query=%22oriented+object+detection%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50) | 搜索新预印本，并查看已有论文的修订、发表备注与代码链接 |
-| [CVF Open Access](https://openaccess.thecvf.com/) | 核实 CVPR / ICCV / WACV 正式论文 |
-| [ECVA](https://www.ecva.net/papers.php) | 核实 ECCV 正式论文 |
-| [OpenReview](https://openreview.net/) | 检查投稿、决定与最终稿；投稿页面本身不代表录用 |
-| [PMLR](https://proceedings.mlr.press/) | 核实 ICML 等会议论文 |
-| [NeurIPS Proceedings](https://proceedings.neurips.cc/) | 核实 NeurIPS 论文 |
-| 论文作者的项目主页与代码仓库 | 检查代码是占位、部分实现还是完整发布；记录变更 |
+| [arXiv search](https://arxiv.org/search/?query=%22oriented+object+detection%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50) | Discover new preprints and check revisions, publication comments, and code links for existing papers |
+| [CVF Open Access](https://openaccess.thecvf.com/) | Verify officially published CVPR / ICCV / WACV papers |
+| [ECVA](https://www.ecva.net/papers.php) | Verify officially published ECCV papers |
+| [OpenReview](https://openreview.net/) | Check submissions, decisions, and final versions; a submission page alone does not establish acceptance |
+| [PMLR](https://proceedings.mlr.press/) | Verify papers from ICML and other conferences |
+| [NeurIPS Proceedings](https://proceedings.neurips.cc/) | Verify NeurIPS papers |
+| Authors' project pages and code repositories | Check whether code is a placeholder, a partial implementation, or a full release; record changes |
 
-检索词包括 `oriented object detection`、`rotated object detection`、`oriented bounding box`，可结合 `angle`、`Gaussian`、`DETR` 和 `point-supervised`。检索结果摘要用来发现线索，收录前打开原始页面。
+Search terms include `oriented object detection`, `rotated object detection`, and `oriented bounding box`, optionally combined with `angle`, `Gaussian`, `DETR`, and `point-supervised`. Use search-result snippets to discover candidates, then open original sources before adding them.
 
-## 初始清单中的状态边界
+## Status Qualifications in the Initial List
 
-- [RiO-DETR](https://arxiv.org/abs/2603.09411) 的最新 arXiv 备注声明 ECCV 2026 已录用；[代码仓库](https://github.com/RicePasteM/RiO-DETR) 仅公开基础框架和部分权重，论文特定技术改进未公开。
-- [Point2RBox-v3](https://arxiv.org/abs/2509.26281) 的首发年份为 2025，按 ICLR 2026 归档。
-- [LOGOS](https://arxiv.org/abs/2607.08004) 于 2026 年上传 arXiv，但作者声明 SOICT 2025 已录用；清单保留这一限定。
-- [FGAA-FPN](https://arxiv.org/abs/2602.10710) 只有投稿备注，清单标记为预印本。
+- The latest arXiv comments for [RiO-DETR](https://arxiv.org/abs/2603.09411) state that it has been accepted to ECCV 2026. Its [code repository](https://github.com/RicePasteM/RiO-DETR) provides only the base framework and some weights; the paper-specific technical improvements have not been released.
+- [Point2RBox-v3](https://arxiv.org/abs/2509.26281) first appeared in 2025 and is filed under ICLR 2026.
+- [LOGOS](https://arxiv.org/abs/2607.08004) was uploaded to arXiv in 2026, but the authors state that it was accepted to SOICT 2025. The list preserves this qualification.
+- [FGAA-FPN](https://arxiv.org/abs/2602.10710) has only a submission comment and is listed as a preprint.
 
-[返回论文清单](README.md)
+[Back to the paper list](README.md)

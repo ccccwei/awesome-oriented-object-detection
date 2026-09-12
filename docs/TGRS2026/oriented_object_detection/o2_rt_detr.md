@@ -1,37 +1,39 @@
 # Real-Time Oriented Object Detection Transformer in Remote Sensing Images
 
-- 方法简称：**O2-RT-DETR**。
-- 发表状态：**IEEE Transactions on Geoscience and Remote Sensing（TGRS），2026**；arXiv 刊物信息与作者仓库提供 DOI。
-- [Paper · arXiv](https://arxiv.org/abs/2603.15497) · [Code · 官方仓库](https://github.com/wokaikaixinxin/O2-RT-DETR) · [DOI · 期刊版本](https://doi.org/10.1109/TGRS.2026.3671683)
-- 元数据核实：**2026-09-12**。代码已公开；本笔记状态：**摘要初筛 / 待读 / 未验证**。
+**English** | [简体中文](o2_rt_detr.zh-CN.md)
 
-## 一句话总结
+- Method abbreviation: **O2-RT-DETR**.
+- Publication status: **IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2026**; the arXiv journal information and the authors' repository provide the DOI.
+- [Paper · arXiv](https://arxiv.org/abs/2603.15497) · [Code · Official repository](https://github.com/wokaikaixinxin/O2-RT-DETR) · [DOI · Journal version](https://doi.org/10.1109/TGRS.2026.3671683)
+- Metadata verified: **2026-09-12**. Code is public. Note stage / reading status / reproduction status: **Abstract screening / To read / Unverified**.
 
-该工作将角度分布细化、顶点集合的几何匹配和旋转对比去噪加入实时 DETR，以改进旋转目标的方向表达、匹配及训练稳定性。[依据：论文摘要](https://arxiv.org/abs/2603.15497)
+## One-sentence summary
 
-## 研究问题
+This work adds angle distribution refinement, geometric matching based on vertex sets, and rotated contrastive denoising to real-time DETR to improve orientation representation, matching, and training stability for oriented objects. [Source: paper abstract](https://arxiv.org/abs/2603.15497)
 
-实时检测 Transformer 如何显式处理旋转目标的角度不确定性，以及由几何匹配和查询分配带来的训练问题？
+## Research question
 
-## 方法概览
+How can a real-time detection Transformer explicitly handle angle uncertainty in oriented objects and the training problems arising from geometric matching and query assignment?
 
-- **角度分布细化**：以概率分布的迭代细化表达角度预测及其不确定性。
-- **几何匹配**：将基于框顶点集合的 Chamfer 距离纳入二分图匹配代价。
-- **旋转对比去噪**：设计面向旋转检测的去噪训练，并分析噪声模式及不同解码层之间的查询分配不稳定性。
-- 作者报告了适配不同实时 DETR 基础模型的变体；[官方仓库](https://github.com/wokaikaixinxin/O2-RT-DETR)提供实现入口。
+## Method overview
 
-## 精读与实验待核实
+- **Angle distribution refinement**: represent angle predictions and their uncertainty through iterative refinement of a probability distribution.
+- **Geometric matching**: incorporate a Chamfer distance based on box vertex sets into the bipartite matching cost.
+- **Rotated contrastive denoising**: design denoising training for oriented detection and analyze noise patterns and query assignment instability across decoder layers.
+- The authors report variants adapted to different real-time DETR base models; the [official repository](https://github.com/wokaikaixinxin/O2-RT-DETR) provides the implementation.
 
-- [ ] 核对角度分布的取值范围、周期边界、迭代更新与解码细节。
-- [ ] 对照消融分析角度细化、Chamfer 匹配与去噪各自的贡献，记录具体基础模型与训练设置。
-- [ ] 复核查询分配不稳定性的定义，明确它与检测性能之间的证据关系。
+## Items to verify through a full review and experiments
 
-## 部署阅读问题
+- [ ] Check the angle distribution's range, periodic boundaries, iterative updates, and decoding details.
+- [ ] Use the ablations to examine the individual contributions of angle refinement, Chamfer matching, and denoising, recording the specific base models and training settings.
+- [ ] Review the definition of query assignment instability and clarify the evidence connecting it to detection performance.
 
-- [ ] 确认匹配代价和去噪模块是否只在训练阶段使用，列出实际推理图中的新增运算。
-- [ ] 角度分布更新和旋转框解码能否完整导出到目标后端？
-- [ ] 核对论文速度测量的硬件、精度、批量及前后处理边界，再制定端到端测试方案。
+## Deployment questions
 
-以上为待验证问题；本笔记尚未复核论文性能数字，也未进行代码复现或部署测试。
+- [ ] Confirm whether the matching cost and denoising modules are used only during training, and list the operations added to the actual inference graph.
+- [ ] Can angle distribution updates and rotated box decoding be fully exported to the target backend?
+- [ ] Check the hardware, precision, batch size, and inclusion of preprocessing and postprocessing in the paper's speed measurements before designing an end-to-end test plan.
 
-[返回论文列表](../../../README.md)
+These questions remain unverified. This note has not yet checked the paper's performance figures or carried out code reproduction or deployment tests.
+
+[Back to the paper list](../../../README.md) · [Reading tracker](../../../TRACKING.md) · [Paper note template](../../../templates/paper-note.md)

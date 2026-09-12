@@ -1,27 +1,29 @@
-# 阅读与核实记录
+# Reading and Verification Tracker
 
-最近更新：2026-09-12。下表是阅读进度与元数据核实记录；摘要初筛不等于精读，作者代码公开不等于本地复现。
+**English** | [简体中文](TRACKING.zh-CN.md)
 
-| 论文 | 关注问题 | 阅读 | 复现 | 代码状态 | 核实日期 | 笔记 |
+Last updated: 2026-09-12. This tracker records reading progress and metadata checks. Abstract screening is not close reading, and a code release does not imply local reproduction.
+
+| Paper | Reading focus | Reading | Reproduction | Code status | Verified on | Note |
 | --- | --- | --- | --- | --- | --- | --- |
-| RiO-DETR | 实时 DETR；内容驱动角度估计、周期细化与密集监督 | 待读 | 未验证 | 部分公开：仅基础实现 | 2026-09-12 | 待建立 |
-| O2-RT-DETR | 实时 DETR；角度分布细化、几何匹配与旋转去噪 | 待读 | 未验证 | 已公开；未运行 | 2026-09-12 | [摘要初筛](docs/TGRS2026/oriented_object_detection/o2_rt_detr.md) |
-| Point2RBox-v3 | 点监督；渐进分配与动态掩码损失改进伪标签 | 待读 | 未验证 | 已公开；未运行 | 2026-09-12 | 待建立 |
-| FGAA-FPN | 特征金字塔；前景引导与角度感知特征融合 | 待读 | 未验证 | 未核实 | 2026-09-12 | 待建立 |
-| GauCho | 高斯表示；通过 Cholesky 分解直接回归分布参数 | 待读 | 未验证 | 已公开；未运行 | 2026-09-12 | [摘要初筛](docs/CVPR2025/oriented_object_detection/gaucho.md) |
-| Point2RBox-v2 | 点监督；利用实例空间布局与一致性约束学习旋转框 | 待读 | 未验证 | 已公开；未运行 | 2026-09-12 | 待建立 |
-| LOGOS | 语言引导；用文本提示调制内容查询 | 待读 | 未验证 | 未核实 | 2026-09-12 | 待建立 |
-| ARC | 旋转特征；自适应旋转卷积核增强方向建模 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
-| PSC | 角度编码；用相位表达周期与旋转对称性 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
-| KLD | 回归损失；以高斯分布间 KL 散度学习旋转框 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
-| Oriented R-CNN | 两阶段检测；直接生成旋转候选框并进行对齐与精修 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
-| GWD | 回归损失；以高斯距离处理角度边界与框表示歧义 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | [摘要初筛](docs/ICML2021/oriented_object_detection/gwd.md) |
-| ReDet | 旋转特征；等变骨干与旋转不变 RoI 对齐 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
-| CSL | 角度编码；将角度回归转为带环形平滑标签的分类 | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
-| RoI Transformer | 两阶段检测；将水平 RoI 转成与目标对齐的旋转 RoI | 待读 | 未验证 | 作者入口；完整性未审计 | 2026-09-12 | 待建立 |
+| RiO-DETR | Real-time DETR; content-driven angle estimation, periodic refinement, and dense supervision | To read | Unverified | Partial release: base implementation only | 2026-09-12 | Not created |
+| O2-RT-DETR | Real-time DETR; angle distribution refinement, geometric matching, and rotated denoising | To read | Unverified | Released; not run locally | 2026-09-12 | [Abstract screening](docs/TGRS2026/oriented_object_detection/o2_rt_detr.md) |
+| Point2RBox-v3 | Point supervision; progressive assignment and dynamic mask loss for pseudo-label refinement | To read | Unverified | Released; not run locally | 2026-09-12 | Not created |
+| FGAA-FPN | Feature pyramids; foreground guidance and angle-aware feature fusion | To read | Unverified | Unverified | 2026-09-12 | Not created |
+| GauCho | Gaussian representations; direct distribution regression through Cholesky decomposition | To read | Unverified | Released; not run locally | 2026-09-12 | [Abstract screening](docs/CVPR2025/oriented_object_detection/gaucho.md) |
+| Point2RBox-v2 | Point supervision; instance spatial layout and consistency constraints | To read | Unverified | Released; not run locally | 2026-09-12 | Not created |
+| LOGOS | Language guidance; text prompts modulate content queries | To read | Unverified | Unverified | 2026-09-12 | Not created |
+| ARC | Rotation-aware features; adaptive rotated convolution kernels | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
+| PSC | Angle coding; phase-based representations of periodicity and rotational symmetry | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
+| KLD | Regression loss; KL divergence between Gaussian representations of rotated boxes | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
+| Oriented R-CNN | Two-stage detection; direct oriented proposals, alignment, and refinement | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
+| GWD | Regression loss; Gaussian distance for angle boundaries and box ambiguities | To read | Unverified | Author link; completeness not audited | 2026-09-12 | [Abstract screening](docs/ICML2021/oriented_object_detection/gwd.md) |
+| ReDet | Rotation-aware features; equivariant backbone and rotation-invariant RoI alignment | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
+| CSL | Angle coding; classification with circular smooth labels | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
+| RoI Transformer | Two-stage detection; transforming horizontal RoIs into aligned oriented RoIs | To read | Unverified | Author link; completeness not audited | 2026-09-12 | Not created |
 
-阅读状态：`待读 → 在读 → 已读`，也可标记 `暂缓`。只有完成精读并留下笔记才标记已读。
+Reading status: `To read → Reading → Read`, or `Deferred`. Mark a paper as read only after close reading and a written note.
 
-复现状态：`未验证 → 复现中 → 已复现`，也可标记 `暂缓`。已复现必须有环境、代码版本、配置、命令和结果证据。
+Reproduction status: `Unverified → In progress → Reproduced`, or `Deferred`. A reproduced result must include the environment, code version, configuration, commands, and result evidence.
 
-[返回论文清单](README.md)
+[Back to the paper list](README.md)

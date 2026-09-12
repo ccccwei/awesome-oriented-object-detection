@@ -1,62 +1,64 @@
-# 论文简称：论文完整标题
+# Short Name: Full Paper Title
 
-> 复制到 `docs/<VenueYear>/oriented_object_detection/<short-name>.md` 后填写；未执行的实验保留“未验证”。
+**English** | [简体中文](paper-note.zh-CN.md)
 
-## 基本信息
+> Copy this template to `docs/<VenueYear>/oriented_object_detection/<short-name>.md` and fill it in. Leave experiments that have not been run as “Unverified.” Create the corresponding Chinese version and update the language-switch link above to its actual filename.
 
-| 字段 | 内容 |
+## Basic Information
+
+| Field | Details |
 | --- | --- |
-| 完整标题 / 作者 | 待填写 |
-| 正式发表 / 预印本 | 会议或期刊及年份；仅有 arXiv 时明确标注预印本 |
-| 论文 / 发表证据 | 原文链接；录用依据链接（如与原文入口不同） |
-| 官方代码 / 代码状态 | 链接；已发布 / 仅占位 / 未核实；实际复现时记录 commit |
-| 首发日期 / 本次阅读版本 | arXiv v1 日期、所读版本与日期；无 arXiv 时写不适用 |
-| 收录日期 / 最近核实 | YYYY-MM-DD / YYYY-MM-DD |
-| 阅读状态 | 待读 / 在读 / 已读 / 暂缓 |
-| 复现状态 | 未验证 / 复现中 / 已复现 / 暂缓 |
-| 主题标签 | 检测框架 / 角度编码 / 回归损失 / 旋转特征 / DETR / 弱监督 |
+| Full title / Authors | To fill in |
+| Formal publication / Preprint | Conference or journal and year; explicitly label a paper as a preprint if only arXiv is available |
+| Paper / Publication evidence | Original paper link; acceptance evidence if it differs from the paper link |
+| Official code / Code status | Link; released / placeholder only / unverified; record the commit used for reproduction |
+| First release / Version read | arXiv v1 date, version read, and its date; use N/A if there is no arXiv version |
+| Date added / Last verified | YYYY-MM-DD / YYYY-MM-DD |
+| Reading status | To read / Reading / Read / Deferred |
+| Reproduction status | Unverified / In progress / Reproduced / Deferred |
+| Topic tags | Detection frameworks / Angle encoding / Regression losses / Rotation-aware features / DETR / Weak supervision |
 
-## 初筛：为什么值得读
+## Initial Screening: Why Read This Paper?
 
-- 论文试图解决的问题：
-- 作者摘要中的核心方法（注明这是作者的主张）：
-- 与已有方法的区别：
-- 潜在应用（我们的待验证假设）：
+- Problem the paper aims to solve:
+- Core approach from the authors' abstract (identify it as the authors' claim):
+- Differences from existing methods:
+- Potential applications (our hypotheses to validate):
 
-## 精读记录
+## Close Reading Notes
 
-- 框表示、角度范围、周期与坐标约定：
-- 核心公式 / 图 / 章节及自己的解释：
-- 训练阶段新增什么，推理阶段保留什么：
-- 消融是否支持作者的解释：
-- 边界条件、失败案例与未解决问题：
+- Box representation, angle range, periodicity, and coordinate conventions:
+- Key equations / figures / sections and our explanation:
+- What is added during training and what remains at inference:
+- Whether ablations support the authors' explanation:
+- Boundary conditions, failure cases, and unresolved questions:
 
-## 实验与部署核对
+## Experiments and Deployment Checks
 
-论文报告值和自己实测值分开记录；尚未测试时不要填预计性能。
+Keep paper-reported values separate from our measurements. Do not fill in expected performance before testing.
 
-| 项目 | 论文设置 / 报告值 | 自己的设置 / 实测值 |
+| Item | Paper settings / Reported values | Our settings / Measured values |
 | --- | --- | --- |
-| 数据集版本、划分、任务 | 待核实 | 未验证 |
-| Backbone、预训练、输入尺寸、切图与重叠 | 待核实 | 未验证 |
-| 单尺度 / 多尺度、TTA、训练预算 | 待核实 | 未验证 |
-| AP 定义、IoU 阈值与评测工具版本 | 待核实 | 未验证 |
-| GPU、软件版本、Batch、精度模式 | 待核实 | 未验证 |
-| 预热、样本量、计时边界、同步方式 | 待核实 | 未验证 |
-| 检测质量、端到端 P50 / P95、显存 | 待核实 | 未验证 |
-| ONNX / TensorRT、特殊算子 / Plugin | 待核实 | 未验证 |
-| 旋转 NMS、解码和坐标还原 | 待核实 | 未验证 |
+| Dataset version, split, task | To verify | Unverified |
+| Backbone, pretraining, input size, tiling, and overlap | To verify | Unverified |
+| Single-scale / Multi-scale, TTA, training budget | To verify | Unverified |
+| AP definition, IoU thresholds, and evaluation tool version | To verify | Unverified |
+| GPU, software versions, batch size, precision | To verify | Unverified |
+| Warm-up, sample count, timing boundaries, synchronization | To verify | Unverified |
+| Detection quality, end-to-end P50 / P95 latency, GPU memory | To verify | Unverified |
+| ONNX / TensorRT, custom operators / Plugins | To verify | Unverified |
+| Rotated NMS, decoding, and coordinate restoration | To verify | Unverified |
 
-- 复现命令、配置、代码 commit 和原始日志路径：
-- 应用验证：按目标尺寸、长宽比、角度和密集程度拆分结果；记录漏检、误报和单图端到端延迟。
-- 几何框的朝向是否足以满足业务，是否还需要区分正反方向等语义：
+- Reproduction commands, configuration, code commit, and raw log paths:
+- Application validation: break down results by object size, aspect ratio, angle, and density; record missed detections, false positives, and per-image end-to-end latency.
+- Whether the geometric box orientation meets application needs, or whether semantic direction such as front versus back must also be distinguished:
 
-## 结论与下一步
+## Conclusions and Next Steps
 
-- 已证实的结论与证据：
-- 仍属于假设的判断：
-- 是否继续阅读 / 复现及原因：
-- 下一项可执行动作：
-- 讲解提纲：
+- Verified conclusions and supporting evidence:
+- Judgments that remain hypotheses:
+- Whether to continue reading / reproduction, and why:
+- Next actionable step:
+- Explanation outline:
 
-完成阅读后在 `TRACKING.md` 回填阅读与复现状态，并更新 README 的笔记链接。只有可运行命令、环境、数据口径和结果证据齐全时，才标记“已复现”。
+After reading, update the reading and reproduction status in `TRACKING.md` and the note link in the README. Mark a paper as “Reproduced” only when runnable commands, the environment, dataset and evaluation details, and result evidence are all available.

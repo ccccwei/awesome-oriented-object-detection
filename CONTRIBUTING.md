@@ -1,48 +1,55 @@
-# 维护与贡献
+# Maintenance and Contributing
 
-欢迎补充旋转目标检测论文、作者代码与中文阅读笔记。范围包括二维旋转框检测及直接相关的表示、损失、特征、监督和部署方法。
+**English** | [简体中文](CONTRIBUTING.zh-CN.md)
 
-## 新增论文
+Contributions of oriented object detection papers, author-maintained code, and bilingual reading notes are welcome. The scope covers 2D oriented bounding box detection and directly related representations, losses, features, supervision, and deployment methods.
 
-1. 打开原始来源，核对完整标题、发表状态与年份。会议官网和论文集优先；只有作者录用声明时保留限定；投稿不等于录用。
-2. 用 arXiv ID（忽略版本后缀）、DOI、标题和作者检查重复。预印本和会议版保留一个主条目；独立的新方法论文单独收录。
-3. 在 `README.md` 的主主题下添加一行，主题内按年份倒序排列。
-4. 在 `TRACKING.md` 添加关注问题、阅读和复现状态、代码状态与核实日期。新条目默认待读、未验证。
-5. 在 `CHANGELOG.md` 记录新增或修改，并更新首页数量和最近核实日期。
+## Adding a Paper
+
+1. Open the original source and verify the full title, publication status, and year. Prefer official conference websites and proceedings; qualify acceptance claims when only an author's statement is available. Submission does not imply acceptance.
+2. Check for duplicates using the arXiv ID (without the version suffix), DOI, title, and authors. Keep one main entry for a preprint and its conference version; list independent papers introducing new methods separately.
+3. Add a row under the paper's primary topic in `README.md`, in reverse chronological order within that topic.
+4. Add questions to investigate, reading and reproduction status, code availability, and the verification date to `TRACKING.md`. New entries start as `To read` and `Unverified`.
+5. Record additions or changes in `CHANGELOG.md`, and update the counts and latest verification date on the homepage.
 
 ```markdown
-| 2026 | arXiv 预印本 | 完整论文标题 | [paper](论文链接) · [code](作者代码链接) |
+| 2026 | arXiv preprint | Full Paper Title | [paper](paper-url) · [code](author-code-url) |
 ```
 
-无法确认官方代码时写 `code: 未核实`；只有基础实现或部分代码时明确标注。不要将非作者实现标为官方代码。
+Use `code: unverified` when official code cannot be confirmed. Clearly label a baseline implementation or partial release. Do not label third-party implementations as official code.
 
-## 新增笔记
+## Adding a Note
 
-复制 [templates/paper-note.md](templates/paper-note.md) 到：
+Copy [templates/paper-note.md](templates/paper-note.md) to:
 
 ```text
 docs/<VenueYear>/oriented_object_detection/<short-name>.md
 ```
 
-例如 `docs/CVPR2025/oriented_object_detection/gaucho.md`。尚未正式发表的论文可使用 `docs/arXiv2026/`；正式录用后调整路径并同步全部链接。
+For example, `docs/CVPR2025/oriented_object_detection/gaucho.md`. Papers without a formal publication can use `docs/arXiv2026/`; update the path and all links after formal acceptance.
 
-笔记应区分三个阶段：
+Distinguish three stages in each note:
 
-- **摘要初筛**：原始链接、问题、摘要概括和精读问题；不填写尚未核实的实验数字。
-- **精读**：补充方法解释、公式或图表出处、实验设置、证据与局限。
-- **复现**：补充环境、代码 commit、配置、运行命令、原始结果与结论。
+- **Abstract screening**: original links, the problem, an abstract summary, and questions for a close reading. Do not add experimental numbers that have not been verified.
+- **Close reading**: explain the method, cite the relevant equations or figures, and document experimental settings, evidence, and limitations.
+- **Reproduction**: record the environment, code commit, configuration, commands, raw results, and conclusions.
 
-把笔记入口同时加到 README 的 `Links` 列和阅读记录。作者的主张、我们的理解和实测结果分开表述；应用设想保留为待验证问题。
+Link the note from both the README's `Links` column and the reading tracker. Distinguish the authors' claims, our interpretation, and our measured results. Keep application ideas as questions to validate.
 
-## 更新检查
+## Maintaining Both Languages
 
-- 相对链接和目录锚点能打开，表格列数一致，统计数量正确。
-- 已有论文的录用、arXiv 版本和代码发布变化应更新原行，不重复新增。
-- 每篇核实日期只在实际检查后更新，不能批量改成今天来表示新鲜度。
-- 没有同一数据版本、划分、Backbone、切图、输入、TTA 和评测设置的结果，不直接做性能排名。
-- 延迟数据应记录 GPU、Batch、精度模式、预热、样本量、同步方式和计时边界。
-- 原始论文、图片、外部代码和数据保留原出处；本仓库优先保存链接与原创笔记。
+- Use English in the default `.md` file and the same filename with `.zh-CN.md` for Simplified Chinese. Keep both versions in sync when adding or changing content.
+- Keep the language switch at the top of each page and link to the matching language for internal navigation. When adding a note, update both language versions of the paper list and reading tracker.
 
-当前采用手动维护。每次检索记录范围、来源和变更，即使没有新增也可记一次检查；尚未配置定时抓取。
+## Update Checklist
 
-[返回论文清单](README.md)
+- Relative links and section anchors work, table column counts are consistent, and paper counts are correct.
+- Update existing entries when acceptance status, arXiv versions, or code availability change; do not add duplicates.
+- Update a paper's verification date only after checking it. Do not set every date to today to suggest freshness.
+- Do not rank results directly unless they use the same dataset version, split, backbone, tiling, input, TTA, and evaluation settings.
+- For latency measurements, record the GPU, batch size, precision, warm-up, sample count, synchronization method, and timing boundaries.
+- Preserve attribution for original papers, images, external code, and data. Prefer storing links and original notes in this repository.
+
+Maintenance is currently manual. Record the scope, sources, and changes for each search; a check may be logged even when no papers are added. Scheduled collection has not been configured.
+
+[Back to the paper list](README.md)
