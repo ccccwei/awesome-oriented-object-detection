@@ -4,7 +4,7 @@
 
 - Publication status: **CVPR 2025**, verified against the official CVF paper page.
 - [Paper · CVF](https://openaccess.thecvf.com/content/CVPR2025/html/Marques_GauCho_Gaussian_Distributions_with_Cholesky_Decomposition_for_Oriented_Object_Detection_CVPR_2025_paper.html) · [arXiv](https://arxiv.org/abs/2502.01565) · [Code · Official repository](https://github.com/jhlmarques/GauCho) · [DOI · arXiv version](https://doi.org/10.48550/arXiv.2502.01565)
-- Metadata verified: **2026-09-12**. Code is public. Note stage / reading status / reproduction status: **Abstract screening / To read / Unverified**.
+- Metadata verified: **2026-11-27**. Code is public. Note stage / reading status / reproduction status: **Abstract screening / To read / Unverified**.
 
 ## One-sentence summary
 

@@ -5,7 +5,7 @@
 - Method abbreviation: **O2-RT-DETR**.
 - Publication status: **IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2026**; the arXiv journal information and the authors' repository provide the DOI.
 - [Paper · arXiv](https://arxiv.org/abs/2603.15497) · [Code · Official repository](https://github.com/wokaikaixinxin/O2-RT-DETR) · [DOI · Journal version](https://doi.org/10.1109/TGRS.2026.3671683)
-- Metadata verified: **2026-09-12**. Code is public. Note stage / reading status / reproduction status: **Abstract screening / To read / Unverified**.
+- Metadata verified: **2026-11-27**. Code is public. Note stage / reading status / reproduction status: **Abstract screening / To read / Unverified**.
 
 ## One-sentence summary
 

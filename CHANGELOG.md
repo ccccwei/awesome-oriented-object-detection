@@ -2,6 +2,15 @@
 
 **English** | [简体中文](CHANGELOG.zh-CN.md)
 
+## 2026-11-27
+
+- Added 10 papers, growing the collection from 15 to 25: 4 made public since the previous check and 6 backfills. Additions include RiO-DETRv2, GradOrient, Oriented Semi-DETR, FSCR-Net, FSC, FAA, Structure Tensor, Boundary Discontinuity, ReDiffDet, and GSDet.
+- Rechecked 7 existing recent entries and corrected formal proceedings status for RiO-DETR / LOGOS and the journal title, venue, and code link for FGAA-FPN. Verification dates for 8 historical papers remain unchanged.
+- Added bilingual abstract screening notes for RiO-DETRv2 and FSC, bringing the note count to 5. Reading and reproduction statuses remain evidence-based; no models were run.
+- Broadened the weak-supervision category to include semi-supervised work while preserving existing anchors. Synchronized English and Chinese links, counts, and status qualifications.
+- Kept first-posted dates distinct from venue years and submission/acceptance status. Recent arXiv uploads of older conference papers are backfills; future-venue acceptance is not treated as published proceedings.
+- [Search evidence, access limitations, and next checks](updates/2026-11-27.md).
+
 ## 2026-09-12
 
 - Made English the default for the homepage and documentation, with Simplified Chinese counterparts and language switches in both directions.

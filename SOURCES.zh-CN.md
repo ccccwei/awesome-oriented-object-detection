@@ -2,7 +2,7 @@
 
 [English](SOURCES.md) | **简体中文**
 
-本次核实日期：2026-09-12。
+格式参考核实日期：2026-09-12。最近论文检索：2026-11-27，详见[本轮证据记录](updates/2026-11-27.zh-CN.md)。
 
 ## 主要格式参考
 
@@ -40,11 +40,13 @@
 
 检索词包括 `oriented object detection`、`rotated object detection`、`oriented bounding box`，可结合 `angle`、`Gaussian`、`DETR` 和 `point-supervised`。检索结果摘要用来发现线索，收录前打开原始页面。
 
-## 初始清单中的状态边界
+## 当前发表与代码状态说明（2026-11-27）
 
-- [RiO-DETR](https://arxiv.org/abs/2603.09411) 的最新 arXiv 备注声明 ECCV 2026 已录用；[代码仓库](https://github.com/RicePasteM/RiO-DETR) 仅公开基础框架和部分权重，论文特定技术改进未公开。
-- [Point2RBox-v3](https://arxiv.org/abs/2509.26281) 的首发年份为 2025，按 ICLR 2026 归档。
-- [LOGOS](https://arxiv.org/abs/2607.08004) 于 2026 年上传 arXiv，但作者声明 SOICT 2025 已录用；清单保留这一限定。
-- [FGAA-FPN](https://arxiv.org/abs/2602.10710) 只有投稿备注，清单标记为预印本。
+- [RiO-DETR 正式论文集](https://link.springer.com/chapter/10.1007/978-3-032-37083-9_26)确认 ECCV 2026。原版仍只有基础实现；[RiO-DETRv2](https://arxiv.org/abs/2610.29159) 是独立预印本，拥有单独发布的代码。
+- [FGAA-FPN 期刊页](https://link.springer.com/article/10.1007/s00371-026-04668-8)确认 The Visual Computer 2026，并采用更新后的正式标题。它取代了原先仅依据 arXiv 投稿备注的分类。
+- [LOGOS 正式章节](https://link.springer.com/chapter/10.1007/978-981-92-2584-2_6)确认 SOICT 2025 归属；会议年、在线日期及出版社引用年不同，清单按会议年归档。
+- [GradOrient](https://arxiv.org/abs/2611.04616) 的 WACV 2027 录用仍以作者声明为依据；[Oriented Semi-DETR](https://arxiv.org/abs/2611.21223) 与 [FSC](https://arxiv.org/abs/2604.20281) 保持预印本状态。
+- [ReDiffDet](https://github.com/wokaikaixinxin/ReDiffDet) 和 [GSDet](https://github.com/wokaikaixinxin/GSDet) 的仓库明确提供基线入口，完整论文实现未核实。
+- [Point2RBox-v3](https://arxiv.org/abs/2509.26281) 的首发年份为 2025，按 ICLR 2026 归档。所有条目的代码可用性都不代表本仓库已复现。
 
 [返回论文清单](README.zh-CN.md)

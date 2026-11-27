@@ -2,6 +2,15 @@
 
 [English](CHANGELOG.md) | **简体中文**
 
+## 2026-11-27
+
+- 新增 10 篇论文，总数由 15 增至 25：4 篇在上次检查后公开，6 篇为补录。新条目包括 RiO-DETRv2、GradOrient、Oriented Semi-DETR、FSCR-Net、FSC、FAA、Structure Tensor、Boundary Discontinuity、ReDiffDet 和 GSDet。
+- 复核 7 篇既有近期条目，修正 RiO-DETR / LOGOS 的正式论文集状态及 FGAA-FPN 的期刊、标题和代码；其余 8 篇旧条目保留原核实日期。
+- 新增 RiO-DETRv2 与 FSC 两篇双语摘要初筛笔记，总计 5 篇；所有阅读和复现状态保持真实，未运行模型。
+- 扩展弱监督分类以容纳半监督工作，保留既有目录锚点；同步中英文链接、统计和状态说明。
+- 记录首发、会议年份及投稿/录用差异；没有将旧会议论文的新 arXiv 上传算作新成果，也没有将未来会议录用写成已出版。
+- [本次检索证据、访问限制与下一步](updates/2026-11-27.zh-CN.md)。
+
 ## 2026-09-12
 
 - 默认首页和文档改为英文，并增加简体中文对照版本及双向语言切换。

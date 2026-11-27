@@ -2,7 +2,7 @@
 
 **English** | [简体中文](SOURCES.zh-CN.md)
 
-Verified on: 2026-09-12.
+Format references checked on: 2026-09-12. Latest literature search: 2026-11-27; see the [search evidence record](updates/2026-11-27.md).
 
 ## Primary Format Reference
 
@@ -40,11 +40,13 @@ Recent commits or a recent date in a README header do not establish that a paper
 
 Search terms include `oriented object detection`, `rotated object detection`, and `oriented bounding box`, optionally combined with `angle`, `Gaussian`, `DETR`, and `point-supervised`. Use search-result snippets to discover candidates, then open original sources before adding them.
 
-## Status Qualifications in the Initial List
+## Current Publication and Code Qualifications (2026-11-27)
 
-- The latest arXiv comments for [RiO-DETR](https://arxiv.org/abs/2603.09411) state that it has been accepted to ECCV 2026. Its [code repository](https://github.com/RicePasteM/RiO-DETR) provides only the base framework and some weights; the paper-specific technical improvements have not been released.
-- [Point2RBox-v3](https://arxiv.org/abs/2509.26281) first appeared in 2025 and is filed under ICLR 2026.
-- [LOGOS](https://arxiv.org/abs/2607.08004) was uploaded to arXiv in 2026, but the authors state that it was accepted to SOICT 2025. The list preserves this qualification.
-- [FGAA-FPN](https://arxiv.org/abs/2602.10710) has only a submission comment and is listed as a preprint.
+- The [RiO-DETR proceedings](https://link.springer.com/chapter/10.1007/978-3-032-37083-9_26) confirm ECCV 2026. The original code remains a base implementation; [RiO-DETRv2](https://arxiv.org/abs/2610.29159) is an independent preprint with its own released code.
+- The [FGAA-FPN journal page](https://link.springer.com/article/10.1007/s00371-026-04668-8) confirms The Visual Computer 2026 and the revised formal title, superseding the earlier classification based only on the arXiv submission comment.
+- The [LOGOS proceedings chapter](https://link.springer.com/chapter/10.1007/978-981-92-2584-2_6) confirms SOICT 2025. Conference year, online date, and publisher citation year differ; this list uses the conference year.
+- [GradOrient](https://arxiv.org/abs/2611.04616) has author-reported WACV 2027 acceptance; [Oriented Semi-DETR](https://arxiv.org/abs/2611.21223) and [FSC](https://arxiv.org/abs/2604.20281) remain preprints.
+- The [ReDiffDet](https://github.com/wokaikaixinxin/ReDiffDet) and [GSDet](https://github.com/wokaikaixinxin/GSDet) repositories explicitly offer baselines; complete paper implementations are unverified.
+- [Point2RBox-v3](https://arxiv.org/abs/2509.26281) first appeared in 2025 and is indexed under ICLR 2026. Code availability never implies local reproduction in this collection.
 
 [Back to the paper list](README.md)

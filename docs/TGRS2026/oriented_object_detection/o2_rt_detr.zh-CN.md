@@ -5,7 +5,7 @@
 - 方法简称：**O2-RT-DETR**。
 - 发表状态：**IEEE Transactions on Geoscience and Remote Sensing（TGRS），2026**；arXiv 刊物信息与作者仓库提供 DOI。
 - [Paper · arXiv](https://arxiv.org/abs/2603.15497) · [Code · 官方仓库](https://github.com/wokaikaixinxin/O2-RT-DETR) · [DOI · 期刊版本](https://doi.org/10.1109/TGRS.2026.3671683)
-- 元数据核实：**2026-09-12**。代码已公开；本笔记状态：**摘要初筛 / 待读 / 未验证**。
+- 元数据核实：**2026-11-27**。代码已公开；本笔记状态：**摘要初筛 / 待读 / 未验证**。
 
 ## 一句话总结
 

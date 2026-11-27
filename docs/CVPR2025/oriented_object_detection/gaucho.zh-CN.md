@@ -4,7 +4,7 @@
 
 - 发表状态：**CVPR 2025**，已由 CVF 正式论文页核实。
 - [Paper · CVF](https://openaccess.thecvf.com/content/CVPR2025/html/Marques_GauCho_Gaussian_Distributions_with_Cholesky_Decomposition_for_Oriented_Object_Detection_CVPR_2025_paper.html) · [arXiv](https://arxiv.org/abs/2502.01565) · [Code · 官方仓库](https://github.com/jhlmarques/GauCho) · [DOI · arXiv 版本](https://doi.org/10.48550/arXiv.2502.01565)
-- 元数据核实：**2026-09-12**。代码已公开；本笔记状态：**摘要初筛 / 待读 / 未验证**。
+- 元数据核实：**2026-11-27**。代码已公开；本笔记状态：**摘要初筛 / 待读 / 未验证**。
 
 ## 一句话总结
 
